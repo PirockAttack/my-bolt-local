@@ -1,3 +1,6 @@
+#
+# === GENERAL LOGS ===
+#
 logs
 *.log
 npm-debug.log*
@@ -6,25 +9,61 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+#
+# === ENVIRONMENT VARIABLES (NEVER COMMIT SECRETS) ===
+#
+.env
+.env.*
 *.local
+*.vars
 
+#
+# === DEPENDENCIES ===
+#
+node_modules/
+
+#
+# === BUILD OUTPUTS ===
+#
+dist/
+dist-ssr/
+build/
+.cache/
+.wrangler/
+_worker.bundle
+
+#
+# === REMIX / VITE ===
+#
+.server/
+public/build/
+**/*.cache
+
+#
+# === BOLT.NEW / LOCAL FILES ===
+#
+/bolt.db
+/tmp/
+scripts/temp/
+
+#
+# === EDITOR / IDE ===
+#
 .vscode/*
-!.vscode/launch.json
 !.vscode/extensions.json
-.idea
+!.vscode/launch.json
+.idea/
 .DS_Store
+*.swp
+*.swo
+*.swn
+*.swn*
+Thumbs.db
+
+#
+# === OS / MISC ===
+#
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
-*.sw?
-
-/.cache
-/build
-.env*
-*.vars
-.wrangler
-_worker.bundle
