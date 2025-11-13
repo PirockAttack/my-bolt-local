@@ -35,7 +35,7 @@ _worker.bundle
 #
 # === REMIX / VITE ===
 #
-.server/
+/.server/               # FIX: Only ignore root .server, not nested ones
 public/build/
 **/*.cache
 
@@ -67,3 +67,11 @@ Thumbs.db
 *.ntvs*
 *.njsproj
 *.sln
+
+#
+# === ALLOW LLM SERVER CODE (UN-IGNORE) ===
+#
+!app/lib/.server/
+!app/lib/.server/**
+!app/lib/.server/llm/
+!app/lib/.server/llm/**

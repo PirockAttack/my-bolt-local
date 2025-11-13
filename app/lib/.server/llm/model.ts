@@ -5,5 +5,7 @@ export function getAnthropicModel(apiKey: string) {
     apiKey,
   });
 
-  return anthropic('claude-3-5-sonnet-20240620');
+  // Use a current, supported Anthropic model (Claude Sonnet 4.5)
+  // Docs: "Claude API alias: claude-sonnet-4-5"
+  return anthropic('claude-sonnet-4-5');
 }
